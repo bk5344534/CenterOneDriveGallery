@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/bk5344534/CenterOneDriveGallery/releases/download/v1.1.0/CenterOneDriveGallery-v1.1.0.apk",
+  "releaseNotes": "1. 사진 로딩 속도 최적화\n2. 썸네일 고정 및 DB 인덱스 추가",
+  "forceUpdate": false
+}
